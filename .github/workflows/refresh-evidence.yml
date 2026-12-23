@@ -1,0 +1,46 @@
+name: Refresh evidence — contribution heatmap + snapshot
+
+on:
+  schedule:
+    - cron: "30 5 * * *"   # daily, 05:30 UTC
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - "scripts/fetch-contributions.mjs"
+      - "scripts/build-blade-heatmap.mjs"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch contributions snapshot
+        env:
+          GH_USERNAME: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/fetch-contributions.mjs
+
+      - name: Build blood-sweep heatmap
+        env:
+          GH_USERNAME: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OUTPUT_PATH: assets/contribution-blade.svg
+          DATA_PATH: site/data/contributions.json
+        run: node scripts/build-blade-heatmap.mjs
+
+      - name: Commit and push if changed
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "evidence: refresh blade heatmap + contributions snapshot"
+          file_pattern: "assets/contribution-blade.svg site/data/contributions.json"

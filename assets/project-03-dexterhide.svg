@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="DEXTERHIDE. 38+ client-side tools — recon, DNS, threat intel, CVE, dorks, crypto Zero backend, zero trace — speed and privacy by architecture Field-tested across 6+ national CTFs, including the IIT Jodhpur win Stack: Client-side, Vercel.">
+<style>.pr03-serif { font-family: Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif; }
+.pr03-mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+.pr03-sans  { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+
+    .pr03-in   { animation: pr03-in 1.1s cubic-bezier(.16,1,.3,1) both; }
+    .pr03-d1   { animation-delay: .18s; }
+    .pr03-d2   { animation-delay: .38s; }
+    .pr03-d3   { animation-delay: .58s; }
+    .pr03-d4   { animation-delay: .78s; }
+    .pr03-draw { stroke-dasharray: 1300; stroke-dashoffset: 1300;
+                 animation: pr03-draw 1.9s cubic-bezier(.65,0,.35,1) .45s forwards; }
+    @keyframes pr03-in   { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @keyframes pr03-draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .pr03-in, .pr03-d1, .pr03-d2, .pr03-d3, .pr03-d4 { animation: none; }
+      .pr03-draw { animation: none; stroke-dashoffset: 0; }
+      .pr03-chip {}
+    }
+    
+    .pr03-chip { animation: pr03-in .7s cubic-bezier(.34,1.56,.64,1) both; }
+    .pr03-chip:nth-child(1) { animation-delay:.5s } .pr03-chip:nth-child(2) { animation-delay:.58s }
+    .pr03-chip:nth-child(3) { animation-delay:.66s } .pr03-chip:nth-child(4) { animation-delay:.74s }
+    .pr03-chip:nth-child(5) { animation-delay:.82s } .pr03-chip:nth-child(6) { animation-delay:.9s }
+    @keyframes pr03-in { from { opacity:0; transform: translateY(8px) } to { opacity:1; transform:none } }
+    .pr03-blink { animation: pr03-blink 1.6s ease-in-out infinite; }
+    @keyframes pr03-blink { 0%,100% { opacity:.3 } 50% { opacity:1 } }
+    </style>
+
+<defs>
+  <linearGradient id="pr03-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B1016"/><stop offset="1" stop-color="#07090D"/>
+  </linearGradient>
+  <pattern id="pr03-grid" width="26" height="26" patternUnits="userSpaceOnUse">
+    <path d="M26 0H0V26" fill="none" stroke="#1AA9A9" stroke-opacity=".05"/>
+  </pattern>
+  <radialGradient id="pr03-glow" cx="84%" cy="30%" r="55%">
+    <stop offset="0" stop-color="#571020" stop-opacity=".6"/><stop offset="1" stop-color="#571020" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="pr03-clip"><rect width="1200" height="400" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#pr03-clip)">
+  <rect width="1200" height="400" fill="url(#pr03-bg)"/>
+  <rect x="740" width="460" height="400" fill="url(#pr03-grid)"/>
+  <rect width="1200" height="400" fill="url(#pr03-glow)"/>
+  <rect x="14" y="14" width="1172" height="372" rx="12" fill="none" stroke="#EAE4D622" stroke-width="1"/>
+
+  <g class="pr03-in pr03-d1">
+    <text class="pr03-mono" x="56" y="66" font-size="12" letter-spacing="2.6" fill="#1AA9A9">03 · BROWSER ARSENAL</text>
+  </g>
+  <g class="pr03-in pr03-d1">
+    <text class="pr03-serif" x="54" y="122" font-size="44" letter-spacing="-.5" fill="#EAE4D6">DEXTERHIDE</text>
+  </g>
+  <g class="pr03-in pr03-d2">
+    <text class="pr03-sans" x="56" y="188" font-size="14" fill="#9AA4AE"><tspan fill="#C41E3A" class="pr03-mono" font-size="12">›</tspan>  38+ client-side tools — recon, DNS, threat intel, CVE, dorks, crypto</text><text class="pr03-sans" x="56" y="218" font-size="14" fill="#9AA4AE"><tspan fill="#C41E3A" class="pr03-mono" font-size="12">›</tspan>  Zero backend, zero trace — speed and privacy by architecture</text><text class="pr03-sans" x="56" y="248" font-size="14" fill="#9AA4AE"><tspan fill="#C41E3A" class="pr03-mono" font-size="12">›</tspan>  Field-tested across 6+ national CTFs, including the IIT Jodhpur win</text>
+  </g>
+  <g class="pr03-in pr03-d3">
+    <g class="pr03-chip"><rect x="56.0" y="300.0" width="96.6" height="21.8" rx="10.9" fill="#0D141B" stroke="#EAE4D622" stroke-width="1"/><text x="104.3" y="315.9" text-anchor="middle" class="pr03-mono" font-size="11.5" fill="#EAE4D6">Client-side</text></g>
+<g class="pr03-chip"><rect x="162.6" y="300.0" width="62.1" height="21.8" rx="10.9" fill="#0D141B" stroke="#EAE4D622" stroke-width="1"/><text x="193.6" y="315.9" text-anchor="middle" class="pr03-mono" font-size="11.5" fill="#EAE4D6">Vercel</text></g>
+  </g>
+  <g class="pr03-in">
+    
+  <rect x="790" y="128" width="374" height="188" rx="10" fill="#0B1016" stroke="#EAE4D622"/>
+  <rect x="790" y="128" width="374" height="26" rx="10" fill="#101722"/>
+  <rect x="790" y="144" width="374" height="10" fill="#101722"/>
+  <circle cx="808" cy="141" r="4" fill="#C41E3A"/>
+  <circle cx="824" cy="141" r="4" fill="#76828F"/>
+  <circle cx="840" cy="141" r="4" fill="#76828F" opacity=".5"/>
+  <text class="pr03-mono" x="960" y="145" font-size="9.5" letter-spacing="1.5" fill="#76828F" text-anchor="middle">dexterhide.vercel.app</text>
+  <rect x="806" y="172" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="848" y="172" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="890" y="172" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="932" y="172" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="974" y="172" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="1016" y="172" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="1058" y="172" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="1100" y="172" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="806" y="214" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="848" y="214" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="890" y="214" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="932" y="214" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="974" y="214" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="1016" y="214" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.85" stroke="#C41E3A" stroke-width="1.2"/><rect x="1058" y="214" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="1100" y="214" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="806" y="256" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="848" y="256" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="890" y="256" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="932" y="256" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="974" y="256" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="1016" y="256" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="1058" y="256" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/><rect x="1100" y="256" width="34" height="34" rx="4" fill="#571020" fill-opacity="0.28" stroke="#EAE4D614" stroke-width="1"/>
+  <text class="pr03-mono" x="960" y="338" font-size="9" letter-spacing="2" fill="#76828F" text-anchor="middle">38+ TOOLS — ZERO BACKEND, ZERO TRACE</text>
+  </g>
+  <g class="pr03-in pr03-d4">
+    <rect x="56" y="352" width="1088" height="1" fill="#EAE4D614"/>
+    <text class="pr03-mono" x="56" y="376" font-size="10" letter-spacing="1.8" fill="#76828F">EVIDENCE: DEPLOYED LIVE — USED IN NATIONAL COMPETITION</text>
+    <a href="https://dexterhide.vercel.app" target="_blank">
+      <text class="pr03-mono" x="1144" y="376" font-size="10" letter-spacing="1.5" fill="#1AA9A9" text-anchor="end">dexterhide.vercel.app  ↗  ↗</text>
+    </a>
+  </g>
+</g>
+</svg>

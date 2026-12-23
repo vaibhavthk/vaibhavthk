@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vaibhav Pratap Singh — Team Dexter · Offensive Security</title>
+  <meta name="description" content="Vaibhav Pratap Singh — offensive security engineer, AI-driven red teaming, CTF champion. Rank 1 of 300+ at IIT Jodhpur CTF. Founder & lead of Team Dexter. Ex-I4C, Ministry of Home Affairs. A 3D night-bay case file.">
+  <meta name="author" content="Vaibhav Pratap Singh">
+  <meta name="theme-color" content="#05070a">
+  <link rel="canonical" href="https://vaibhavthk.github.io/vaibhavthk/">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Team Dexter">
+  <meta property="og:title" content="Vaibhav Pratap Singh — Team Dexter · Offensive Security">
+  <meta property="og:description" content="Rank 1 of 300+ at IIT Jodhpur CTF. Autonomous red teams, deception middleware, 38-tool browser arsenal. A 3D case file.">
+  <meta property="og:url" content="https://vaibhavthk.github.io/vaibhavthk/">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+</head>
+<body>
+
+  <!-- ================= layers ================= -->
+  <canvas id="gl"></canvas>
+  <div id="vignette"></div>
+  <div id="grain"></div>
+
+  <!-- ================= preloader ================= -->
+  <div id="pre" aria-hidden="true">
+    <div class="pre-in">
+      <div class="pre-mark">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M16 2 C 12 12, 8 17, 8 22 a 8 8 0 1 0 16 0 C 24 17, 20 12, 16 2 Z" fill="#C41E3A"/>
+        </svg>
+      </div>
+      <div class="pre-jp">PROCESSING EVIDENCE</div>
+      <div class="pre-bar"><i id="pre-fill"></i></div>
+      <div class="pre-meta"><span>CASE Nº 66135555</span><b id="pre-pct">0%</b></div>
+    </div>
+  </div>
+
+  <!-- ================= nav ================= -->
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" rel="home">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect x="4" y="8" width="24" height="2.4" rx="1" fill="#EAE4D6" opacity=".85"/>
+        <rect x="7" y="13" width="18" height="2" rx="1" fill="#EAE4D6" opacity=".5"/>
+        <path d="M16 17 C 12.5 24, 10 27, 10 30 a 6 6 0 1 0 12 0 C 22 27, 19.5 24, 16 17 Z" fill="#C41E3A"/>
+      </svg>
+      <span class="brand-tx"><b>DEXTER</b><i>CASE Nº 66135555 · OPEN</i></span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Chapters">
+      <a class="nav-link" href="#dossier" data-ch="dossier"><span>Dossier<i class="alt">01 · Subject</i></span></a>
+      <a class="nav-link" href="#record" data-ch="record"><span>Record<i class="alt">02 · Trophies</i></span></a>
+      <a class="nav-link" href="#operations" data-ch="operations"><span>Operations<i class="alt">03 · Shipped</i></span></a>
+      <a class="nav-link" href="#arsenal" data-ch="arsenal"><span>Arsenal<i class="alt">04 · Loadout</i></span></a>
+      <a class="nav-link" href="#evidence" data-ch="evidence"><span>Evidence<i class="alt">05 · Commits</i></span></a>
+      <a class="nav-link" href="#contact" data-ch="contact"><span>Contact<i class="alt">06 · Channel</i></span></a>
+    </nav>
+    <button class="nav-burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+  </header>
+
+  <!-- ================= progress rail ================= -->
+  <div class="rail" id="rail" aria-hidden="true"></div>
+
+  <div class="cur-dot" id="curdot" aria-hidden="true"></div>
+
+  <!-- ================= page ================= -->
+  <main class="page" id="top">
+
+    <!-- ============ 00 · hero ============ -->
+    <section class="hero" id="hero" data-ch="hero">
+      <div class="hero-top">
+        <div class="eyebrow" data-rv="fade"><span class="dot"></span>CASE FILE Nº 66135555 · OPEN</div>
+        <h1 class="display h-hero" data-rv="up">Vaibhav<br>Pratap <span class="thin">Singh</span></h1>
+        <div class="hero-sub" data-rv="up">
+          <p class="body-lg">Offensive security engineer. AI-driven red teaming. Deception engineering.</p>
+          <p class="mono-line">CTF — FOUNDER &amp; LEAD, <b>TEAM DEXTER</b><br><span class="bl">RANK 1 / 300+</span> — IIT JODHPUR CTF</p>
+        </div>
+      </div>
+      <div class="hero-spacer"></div>
+      <div class="hero-side" aria-hidden="true">
+        <svg class="blood-drop" viewBox="0 0 24 36" fill="none">
+          <path d="M12 2 C 8.5 12, 5 17, 5 24 a 7 7 0 1 0 14 0 C 19 17, 15.5 12, 12 2 Z" fill="#C41E3A"/>
+        </svg>
+        <span class="v">MIAMI SLICE — PROFILE EDITION</span>
+      </div>
+      <div class="hero-foot">
+        <div class="hero-cue"><span>SCROLL TO OPEN THE FILE</span><span class="track"><i></i></span></div>
+        <div class="chapters" role="navigation" aria-label="Case chapters">
+          <button class="chip" data-go="dossier"><span class="txnum">01</span><span><b>Dossier</b></span></button>
+          <button class="chip" data-go="record"><span class="txnum">02</span><span><b>Record</b></span></button>
+          <button class="chip" data-go="operations"><span class="txnum">03</span><span><b>Operations</b></span></button>
+          <button class="chip" data-go="arsenal"><span class="txnum">04</span><span><b>Arsenal</b></span></button>
+          <button class="chip" data-go="evidence"><span class="txnum">05</span><span><b>Evidence</b></span></button>
+          <button class="chip" data-go="contact"><span class="txnum">06</span><span><b>Contact</b></span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 · dossier ============ -->
+    <section class="sec" id="dossier" data-ch="dossier">
+      <header class="sec-head" data-rv="fade">
+        <span class="k"><b>01</b> DOSSIER</span><span class="rule"></span><span class="tag">SUBJECT PROFILE</span>
+      </header>
+      <div class="dossier-grid">
+        <div>
+          <p class="dossier-lead" data-rv="up">
+            Subject aka <b>vaibhavthk</b> / <b>DIGITALHACK</b> — cybersecurity engineer focused on
+            <span class="bl">autonomous red teams</span>, active deception, and OSINT at production grade.
+          </p>
+          <div class="id-rows" data-rv="up">
+            <div class="id-row"><span class="k">Role</span><span class="v">Cybersecurity Engineer — Offensive Security</span></div>
+            <div class="id-row"><span class="k">Focus</span><span class="v">AI-driven red teaming · Deception middleware · OSINT</span></div>
+            <div class="id-row"><span class="k">Gov. record</span><span class="v">I4C, Ministry of Home Affairs<small>Cybersecurity intern, Jun–Jul 2026 — OSINT tooling, APK analysis, forensics exposure</small></span></div>
+            <div class="id-row"><span class="k">Education</span><span class="v">B.Tech CSE, GLA University, Mathura<small>2024 – 2028 · Founder &amp; lead, Team Dexter</small></span></div>
+            <div class="id-row"><span class="k">Base</span><span class="v">Mathura, UP, India</span></div>
+          </div>
+        </div>
+        <div class="stat-grid" data-rv="up">
+          <div class="stat-cell"><div class="n bl">RANK 1</div><div class="c">IIT JODHPUR CTF · 300+ TEAMS</div></div>
+          <div class="stat-cell"><div class="n">3RD</div><div class="c">SURGE CTF — BMU, NATIONAL</div></div>
+          <div class="stat-cell"><div class="n">6+</div><div class="c">NATIONAL CTF EVENTS · CAPTAIN</div></div>
+          <div class="stat-cell"><div class="n">23</div><div class="c">AI AGENTS IN PRODUCTION</div></div>
+          <div class="stat-cell"><div class="n">38+</div><div class="c">BROWSER TOOLS SHIPPED</div></div>
+          <div class="stat-cell"><div class="n tl">92%</div><div class="c">ATTACKER DETECTION RATE</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 · record ============ -->
+    <section class="sec" id="record" data-ch="record">
+      <header class="sec-head" data-rv="fade">
+        <span class="k"><b>02</b> THE RECORD</span><span class="rule"></span><span class="tag">TROPHIES UNDER GLASS</span>
+      </header>
+      <div class="slides">
+        <div class="slide" data-rv="up">
+          <div class="no">SLIDE Nº 01</div>
+          <svg class="drop" viewBox="0 0 24 36" fill="none"><path d="M12 2 C 8.5 12, 5 17, 5 24 a 7 7 0 1 0 14 0 C 19 17, 15.5 12, 12 2 Z" fill="#FF3B4E"/></svg>
+          <div class="rank bl">RANK 1</div><div class="event">IIT JODHPUR CTF</div><div class="sub">NATIONAL — 300+ TEAMS · 2026</div>
+          <div class="custody">CHAIN OF CUSTODY — TEAM DEXTER</div>
+        </div>
+        <div class="slide" data-rv="up">
+          <div class="no">SLIDE Nº 02</div>
+          <svg class="drop" viewBox="0 0 24 36" fill="none"><path d="M12 2 C 8.5 12, 5 17, 5 24 a 7 7 0 1 0 14 0 C 19 17, 15.5 12, 12 2 Z" fill="#FF3B4E"/></svg>
+          <div class="rank bl">3RD</div><div class="event">SURGE CTF — BMU</div><div class="sub">NATIONAL PODIUM · 2026</div>
+          <div class="custody">CHAIN OF CUSTODY — TEAM DEXTER</div>
+        </div>
+        <div class="slide" data-rv="up">
+          <div class="no">SLIDE Nº 03</div>
+          <svg class="drop" viewBox="0 0 24 36" fill="none"><path d="M12 2 C 8.5 12, 5 17, 5 24 a 7 7 0 1 0 14 0 C 19 17, 15.5 12, 12 2 Z" fill="#C41E3A"/></svg>
+          <div class="rank">11TH</div><div class="event">ROOTACCESS CTF</div><div class="sub">NATIONAL · 2026</div>
+          <div class="custody">CHAIN OF CUSTODY — TEAM DEXTER</div>
+        </div>
+        <div class="slide" data-rv="up">
+          <div class="no">SLIDE Nº 04</div>
+          <svg class="drop" viewBox="0 0 24 36" fill="none"><path d="M12 2 C 8.5 12, 5 17, 5 24 a 7 7 0 1 0 14 0 C 19 17, 15.5 12, 12 2 Z" fill="#C41E3A"/></svg>
+          <div class="rank">29TH</div><div class="event">UNI6CTF 1.0</div><div class="sub">NATIONAL · 2026</div>
+          <div class="custody">CHAIN OF CUSTODY — TEAM DEXTER</div>
+        </div>
+        <div class="slide" data-rv="up">
+          <div class="no">SLIDE Nº 05</div>
+          <svg class="drop" viewBox="0 0 24 36" fill="none"><path d="M12 2 C 8.5 12, 5 17, 5 24 a 7 7 0 1 0 14 0 C 19 17, 15.5 12, 12 2 Z" fill="#C41E3A"/></svg>
+          <div class="rank">34TH</div><div class="event">IIIT LUCKNOW CTF</div><div class="sub">OF 300+ TEAMS · 2026</div>
+          <div class="custody">CHAIN OF CUSTODY — TEAM DEXTER</div>
+        </div>
+        <div class="slide" data-rv="up">
+          <div class="no">SLIDE Nº 06</div>
+          <svg class="drop" viewBox="0 0 24 36" fill="none"><path d="M12 2 C 8.5 12, 5 17, 5 24 a 7 7 0 1 0 14 0 C 19 17, 15.5 12, 12 2 Z" fill="#C41E3A"/></svg>
+          <div class="rank">41ST</div><div class="event">HACKZERO '26</div><div class="sub">NATIONAL · 2026</div>
+          <div class="custody">CHAIN OF CUSTODY — TEAM DEXTER</div>
+        </div>
+      </div>
+      <p class="record-note" data-rv="fade">EVERY FINISH CAPTAINED BY TEAM DEXTER — ATTACK-CHAIN WRITEUPS ARCHIVED AT
+        <a href="https://github.com/vaibhavthk/dexter-writeups" target="_blank" rel="noopener">github.com/vaibhavthk/dexter-writeups</a></p>
+    </section>
+
+    <!-- ============ 03 · operations ============ -->
+    <section class="sec" id="operations" data-ch="operations">
+      <header class="sec-head" data-rv="fade">
+        <span class="k"><b>03</b> OPERATIONS</span><span class="rule"></span><span class="tag">SHIPPED SYSTEMS</span>
+      </header>
+      <div class="ops">
+
+        <article class="op" data-rv="up">
+          <div>
+            <div class="kick">01 · Autonomous red teams</div>
+            <h3>DEXTER AI PENTEST</h3>
+            <ul>
+              <li><b>23 specialized AI agents</b> over 120+ integrated security tools</li>
+              <li><b>41 operation templates</b> — web, network, AD, cloud, OSINT, CTF</li>
+              <li>Ghost Protocol: full engagements <b>end-to-end, zero manual intervention</b></li>
+            </ul>
+            <div class="meta"><span>LangGraph</span><span>MCP</span><span>SQLite</span><span>MITRE ATT&amp;CK</span></div>
+          </div>
+          <div class="op-side">
+            <span class="ev">EVIDENCE: 50+ LAB ENGAGEMENTS · 6 ATTACK CATEGORIES</span>
+            <a class="go" href="https://github.com/vaibhavthk/DEXTER-AI-PENTEST-V2" target="_blank" rel="noopener">Repository
+              <span class="ar"><svg viewBox="0 0 14 14" fill="none"><path d="M2 12 L12 2 M4 2 h8 v8" stroke="#1AA9A9" stroke-width="1.6"/></svg></span></a>
+          </div>
+        </article>
+
+        <article class="op" data-rv="up">
+          <div>
+            <div class="kick">02 · Active defense</div>
+            <h3>GHOSTMIRROR</h3>
+            <ul>
+              <li><b>Detect → Deceive → Track → Trap</b> — attackers routed into a mirrored fake backend</li>
+              <li>WRAITH threat scoring — IP reputation 25% · anomaly 35% · behavior 40%</li>
+              <li><b>92% attacker detection rate</b>, zero false positives across 100+ attack scenarios</li>
+            </ul>
+            <div class="meta"><span>FastAPI</span><span>Gemini</span><span>SQLite</span><span>Next.js 14 SOC</span></div>
+          </div>
+          <div class="op-side">
+            <span class="ev">EVIDENCE: REAL-TIME SOC ALERTS · MITRE MAPPING</span>
+            <a class="go" href="https://github.com/vaibhavthk/GHOSTMIRROR" target="_blank" rel="noopener">Repository
+              <span class="ar"><svg viewBox="0 0 14 14" fill="none"><path d="M2 12 L12 2 M4 2 h8 v8" stroke="#1AA9A9" stroke-width="1.6"/></svg></span></a>
+          </div>
+        </article>
+
+        <article class="op" data-rv="up">
+          <div>
+            <div class="kick">03 · Browser arsenal</div>
+            <h3>DEXTERHIDE</h3>
+            <ul>
+              <li><b>38+ client-side tools</b> — recon, DNS, threat intel, CVE, dorks, crypto</li>
+              <li>Zero backend, zero trace — <b>speed and privacy by architecture</b></li>
+              <li>Field-tested across <b>6+ national CTFs</b>, including the IIT Jodhpur win</li>
+            </ul>
+            <div class="meta"><span>Client-side</span><span>Vercel</span></div>
+          </div>
+          <div class="op-side">
+            <span class="ev">EVIDENCE: LIVE — USED IN NATIONAL COMPETITION</span>
+            <a class="go" href="https://dexterhide.vercel.app" target="_blank" rel="noopener">Launch arsenal
+              <span class="ar"><svg viewBox="0 0 14 14" fill="none"><path d="M2 12 L12 2 M4 2 h8 v8" stroke="#1AA9A9" stroke-width="1.6"/></svg></span></a>
+          </div>
+        </article>
+
+        <article class="op" data-rv="up">
+          <div>
+            <div class="kick">04 · Competition infrastructure</div>
+            <h3>DEXTER PLAYZ</h3>
+            <ul>
+              <li>CTF platform — challenge management, <b>dynamic scoring, first-blood bonuses</b></li>
+              <li>JWT auth with refresh sessions · <b>real-time leaderboard</b></li>
+              <li>Seeded challenges across <b>7 categories</b> · Docker Compose deploy</li>
+            </ul>
+            <div class="meta"><span>JWT</span><span>Docker</span><span>FastAPI</span><span>Vite</span></div>
+          </div>
+          <div class="op-side">
+            <span class="ev">EVIDENCE: PRODUCTION-READY — CTFD / PICOCTF / HTB LINEAGE</span>
+            <a class="go" href="https://github.com/vaibhavthk/ctf-platform" target="_blank" rel="noopener">Repository
+              <span class="ar"><svg viewBox="0 0 14 14" fill="none"><path d="M2 12 L12 2 M4 2 h8 v8" stroke="#1AA9A9" stroke-width="1.6"/></svg></span></a>
+          </div>
+        </article>
+
+        <article class="op" data-rv="up">
+          <div>
+            <div class="kick">05 · Anomaly detection</div>
+            <h3>ZERO-DAY RADAR</h3>
+            <ul>
+              <li><b>Learns normal traffic only</b> — flags deviations without labeled attacks</li>
+              <li>Isolation Forest (primary) · One-Class SVM · Local Outlier Factor</li>
+              <li>Leakage-safe pipeline — ROC, confusion matrix, score distributions</li>
+            </ul>
+            <div class="meta"><span>Python</span><span>scikit-learn</span></div>
+          </div>
+          <div class="op-side">
+            <span class="ev">EVIDENCE: UNSUPERVISED BY DESIGN</span>
+            <a class="go" href="https://github.com/vaibhavthk/zeroday" target="_blank" rel="noopener">Repository
+              <span class="ar"><svg viewBox="0 0 14 14" fill="none"><path d="M2 12 L12 2 M4 2 h8 v8" stroke="#1AA9A9" stroke-width="1.6"/></svg></span></a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ 04 · arsenal ============ -->
+    <section class="sec" id="arsenal" data-ch="arsenal">
+      <header class="sec-head" data-rv="fade">
+        <span class="k"><b>04</b> ARSENAL</span><span class="rule"></span><span class="tag">LOADOUT — VERIFIED IN LABS AND NATIONAL ARENAS</span>
+      </header>
+      <div class="arsenal-grid">
+        <div class="loadout offense" data-rv="up">
+          <h4>OFFENSE</h4>
+          <div class="chips"><span>Web App Pentesting</span><span>Network Exploitation</span><span>Privilege Escalation</span><span>OSINT</span><span>Red Teaming</span><span>Autonomous Orchestration</span></div>
+        </div>
+        <div class="loadout ai" data-rv="up">
+          <h4>AI / LLM</h4>
+          <div class="chips"><span>LangGraph</span><span>MCP Protocol</span><span>LLM Tool-Calling</span><span>MITRE ATT&amp;CK Correlation</span><span>Threat Scoring</span></div>
+        </div>
+        <div class="loadout langs" data-rv="up">
+          <h4>LANGUAGES</h4>
+          <div class="chips"><span>Python</span><span>Bash</span><span>Java</span></div>
+        </div>
+        <div class="loadout tools" data-rv="up">
+          <h4>FRAMEWORKS &amp; DATA</h4>
+          <div class="chips"><span>FastAPI</span><span>Next.js</span><span>Prisma</span><span>SQLite</span><span>Docker</span></div>
+        </div>
+        <div class="loadout tools" data-rv="up">
+          <h4>TOOLS</h4>
+          <div class="chips"><span>Nmap</span><span>Burp Suite</span><span>Metasploit</span><span>SQLMap</span><span>Gobuster</span><span>Hydra</span><span>John</span><span>Wireshark</span><span>Nuclei</span><span>Linux CLI</span></div>
+        </div>
+        <div class="loadout labs" data-rv="up">
+          <h4>LABS &amp; RANKS</h4>
+          <div class="chips"><span>TryHackMe — Top 35% · 50+ rooms</span><span>HackTheBox</span><span>6+ National CTFs</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 · evidence ============ -->
+    <section class="sec" id="evidence" data-ch="evidence">
+      <header class="sec-head" data-rv="fade">
+        <span class="k"><b>05</b> EVIDENCE LOCKER</span><span class="rule"></span><span class="tag">DAILY SWEEP</span>
+      </header>
+      <div class="evidence-panel" data-rv="up">
+        <div class="evidence-head">
+          <span class="t">EVIDENCE LOCKER — <b>PUBLIC COMMIT ACTIVITY</b></span>
+          <span class="src" id="hm-src">GITHUB.COM/VAIBHAVTHK</span>
+        </div>
+        <canvas id="heatmap" height="150" aria-label="Contribution heatmap: 52 weeks of public GitHub commits in blood-red scale. Hover any cell for the exact date and count."></canvas>
+        <div class="hm-tip" id="hm-tip"><b id="hm-tip-count"></b><span class="d" id="hm-tip-date"></span></div>
+        <div class="evidence-stats" id="hm-stats"></div>
+      </div>
+    </section>
+
+    <!-- ============ 06 · contact ============ -->
+    <section class="sec fin" id="contact" data-ch="contact">
+      <div class="eyebrow" data-rv="fade">06 · OPEN CHANNEL — SECURE LINE</div>
+      <h2 class="display" data-rv="up">Offense informs <span class="bl">defense.</span></h2>
+      <p class="body-lg" data-rv="up">Every finding verified. Every engagement written up.
+        If you're hiring for offensive security, AI security, or a CTF team that podiums — open the channel.</p>
+      <a class="cta" href="mailto:vaibhavps3107@gmail.com" data-rv="fade">
+        <i></i><span>Open a secure channel</span>
+        <svg viewBox="0 0 14 14" width="13" height="13" fill="none"><path d="M2 12 L12 2 M4 2 h8 v8" stroke="#EAE4D6" stroke-width="1.6"/></svg>
+      </a>
+    </section>
+
+    <!-- ============ footer ============ -->
+    <footer class="foot">
+      <div class="foot-grid">
+        <div>
+          <h4>CASE FILE</h4>
+          <ul>
+            <li><a href="#dossier">01 — Dossier</a></li>
+            <li><a href="#record">02 — The record</a></li>
+            <li><a href="#operations">03 — Operations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>EVIDENCE</h4>
+          <ul>
+            <li><a href="#arsenal">04 — Arsenal</a></li>
+            <li><a href="#evidence">05 — Evidence locker</a></li>
+            <li><a href="https://github.com/vaibhavthk/dexter-writeups" target="_blank" rel="noopener">CTF writeups ↗</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>CHANNELS</h4>
+          <ul>
+            <li><a href="mailto:vaibhavps3107@gmail.com">vaibhavps3107@gmail.com</a></li>
+            <li><a href="https://github.com/vaibhavthk" target="_blank" rel="noopener">github.com/vaibhavthk</a></li>
+            <li><a href="https://www.linkedin.com/in/vaibhavthk" target="_blank" rel="noopener">linkedin.com/in/vaibhavthk</a></li>
+            <li><a href="https://tryhackme.com/p/DIGITALHACK" target="_blank" rel="noopener">tryhackme.com/p/DIGITALHACK</a></li>
+            <li><a href="https://dexterhide.vercel.app" target="_blank" rel="noopener">dexterhide.vercel.app</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-base">
+        <span>CASE FILE — VAIBHAV PRATAP SINGH · TEAM DEXTER</span>
+        <span>MIAMI SLICE — RENDERED LIVE IN WEBGL</span>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="assets/js/three.min.js"></script>
+  <script src="assets/js/scene.js" defer></script>
+  <script src="assets/js/heatmap.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Section 03 — Operations: Shipped systems">
+<style>.t03-serif { font-family: Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif; }
+.t03-mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+.t03-sans  { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+
+    .t03-in   { animation: t03-in 1.1s cubic-bezier(.16,1,.3,1) both; }
+    .t03-d1   { animation-delay: .18s; }
+    .t03-d2   { animation-delay: .38s; }
+    .t03-d3   { animation-delay: .58s; }
+    .t03-d4   { animation-delay: .78s; }
+    .t03-draw { stroke-dasharray: 1300; stroke-dashoffset: 1300;
+                 animation: t03-draw 1.9s cubic-bezier(.65,0,.35,1) .45s forwards; }
+    @keyframes t03-in   { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @keyframes t03-draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .t03-in, .t03-d1, .t03-d2, .t03-d3, .t03-d4 { animation: none; }
+      .t03-draw { animation: none; stroke-dashoffset: 0; }
+      
+    }
+    
+    .t03-sheen { fill: url(#t03-sheen); }
+    </style>
+
+<defs>
+  <linearGradient id="t03-line" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="1160" y2="0">
+    <stop offset="0" stop-color="#C41E3A"/><stop offset=".55" stop-color="#C41E3A" stop-opacity=".35"/>
+    <stop offset="1" stop-color="#C41E3A" stop-opacity="0"/>
+  </linearGradient>
+  
+    <linearGradient id="t03-sheen" gradientUnits="userSpaceOnUse" x1="-460" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#EAE4D6"/><stop offset=".5" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EAE4D6"/>
+      <animateTransform attributeName="gradientTransform" type="translate"
+        values="0 0; 736 0; 736 0" keyTimes="0;.42;1"
+        dur="6.5s" begin="1.2s" repeatCount="indefinite"/>
+    </linearGradient>
+</defs>
+<rect width="1200" height="120" fill="#07090D"/>
+<g class="t03-in">
+  <text class="t03-mono" x="40" y="38" font-size="12" letter-spacing="3.5" fill="#1AA9A9">
+    <tspan fill="#C41E3A">03</tspan>   OPERATIONS</text>
+</g>
+<g class="t03-in t03-d1">
+  <text class="t03-serif" x="38" y="86" font-size="42" font-weight="400" letter-spacing="-.5" fill="#EAE4D6">
+    Shipped <tspan class="t03-sheen" font-style="italic">systems</tspan></text>
+</g>
+<g class="t03-in t03-d2">
+  <text class="t03-mono" x="1160" y="86" font-size="11" letter-spacing="2.5" fill="#76828F" text-anchor="end">WEAPONS CACHE</text>
+</g>
+<rect class="t03-draw" x="40" y="104" width="1120" height="1" fill="none"
+      stroke="url(#t03-line)" stroke-width="1.4"/>
+
+</svg>

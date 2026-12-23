@@ -1,0 +1,68 @@
+/* ==========================================================================
+   Design tokens — "Miami Slice" (Dexter night palette)
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* Palette */
+  --ink:      #05070a;   /* page black */
+  --ink-2:    #0b1016;   /* raised black */
+  --ink-3:    #101722;   /* panel edge */
+  --bone:     #eae4d6;   /* primary text */
+  --bone-dim: #aab4ad;
+  --muted:    #9aa4ae;
+  --faint:    #76828f;
+  --blood:    #c41e3a;   /* primary accent */
+  --blood-d:  #571020;   /* deep blood */
+  --flash:    #ff3b4e;   /* bright blood */
+  --teal:     #1aa9a9;   /* Miami teal — live data */
+  --teal-d:   #0c5355;
+  --line:      rgba(234, 228, 214, .13);
+  --line-soft: rgba(234, 228, 214, .07);
+
+  /* Heat scale (near-black → blood) */
+  --heat-0: #0b1016;
+  --heat-1: #3a0e1b;
+  --heat-2: #6e1530;
+  --heat-3: #a81e38;
+  --heat-4: #ff4d5e;
+
+  /* Typography */
+  --font-display: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+
+  --step--1: clamp(.8rem, .77rem + .16vw, .89rem);
+  --step-0:  clamp(.97rem, .93rem + .2vw, 1.08rem);
+  --step-1:  clamp(1.15rem, 1.08rem + .36vw, 1.38rem);
+  --step-2:  clamp(1.5rem, 1.32rem + .8vw, 2.1rem);
+  --step-3:  clamp(1.9rem, 1.55rem + 1.7vw, 3.1rem);
+  --step-4:  clamp(2.4rem, 1.8rem + 3vw, 4.6rem);
+  --step-5:  clamp(3rem, 2rem + 6vw, 7.6rem);
+
+  /* Spacing */
+  --pad: clamp(20px, 3.4vw, 56px);
+  --nav-h: 84px;
+  --gutter: clamp(1rem, .5rem + 2.5vw, 2.5rem);
+  --max: 1240px;
+
+  /* Motion */
+  --ease:      cubic-bezier(.22, .61, .36, 1);
+  --ease-out:  cubic-bezier(.16, 1, .3, 1);
+  --ease-io:   cubic-bezier(.65, 0, .35, 1);
+  --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+  --dur-1: 160ms;
+  --dur-2: 320ms;
+  --dur-3: 700ms;
+  --dur-4: 1100ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-1: 0ms;
+    --dur-2: 0ms;
+    --dur-3: 0ms;
+    --dur-4: 0ms;
+  }
+}

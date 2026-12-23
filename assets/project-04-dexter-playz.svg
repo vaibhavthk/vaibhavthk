@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="DEXTER PLAYZ. CTF platform — challenge management, dynamic scoring, first-blood bonuses JWT auth with refresh sessions · real-time leaderboard Seeded challenges across 7 categories · Docker Compose deploy Stack: JWT, Docker, FastAPI, Vite.">
+<style>.pr04-serif { font-family: Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif; }
+.pr04-mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+.pr04-sans  { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+
+    .pr04-in   { animation: pr04-in 1.1s cubic-bezier(.16,1,.3,1) both; }
+    .pr04-d1   { animation-delay: .18s; }
+    .pr04-d2   { animation-delay: .38s; }
+    .pr04-d3   { animation-delay: .58s; }
+    .pr04-d4   { animation-delay: .78s; }
+    .pr04-draw { stroke-dasharray: 1300; stroke-dashoffset: 1300;
+                 animation: pr04-draw 1.9s cubic-bezier(.65,0,.35,1) .45s forwards; }
+    @keyframes pr04-in   { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @keyframes pr04-draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .pr04-in, .pr04-d1, .pr04-d2, .pr04-d3, .pr04-d4 { animation: none; }
+      .pr04-draw { animation: none; stroke-dashoffset: 0; }
+      .pr04-chip {}
+    }
+    
+    .pr04-chip { animation: pr04-in .7s cubic-bezier(.34,1.56,.64,1) both; }
+    .pr04-chip:nth-child(1) { animation-delay:.5s } .pr04-chip:nth-child(2) { animation-delay:.58s }
+    .pr04-chip:nth-child(3) { animation-delay:.66s } .pr04-chip:nth-child(4) { animation-delay:.74s }
+    .pr04-chip:nth-child(5) { animation-delay:.82s } .pr04-chip:nth-child(6) { animation-delay:.9s }
+    @keyframes pr04-in { from { opacity:0; transform: translateY(8px) } to { opacity:1; transform:none } }
+    .pr04-blink { animation: pr04-blink 1.6s ease-in-out infinite; }
+    @keyframes pr04-blink { 0%,100% { opacity:.3 } 50% { opacity:1 } }
+    </style>
+
+<defs>
+  <linearGradient id="pr04-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B1016"/><stop offset="1" stop-color="#07090D"/>
+  </linearGradient>
+  <pattern id="pr04-grid" width="26" height="26" patternUnits="userSpaceOnUse">
+    <path d="M26 0H0V26" fill="none" stroke="#1AA9A9" stroke-opacity=".05"/>
+  </pattern>
+  <radialGradient id="pr04-glow" cx="84%" cy="30%" r="55%">
+    <stop offset="0" stop-color="#571020" stop-opacity=".6"/><stop offset="1" stop-color="#571020" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="pr04-clip"><rect width="1200" height="400" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#pr04-clip)">
+  <rect width="1200" height="400" fill="url(#pr04-bg)"/>
+  <rect x="740" width="460" height="400" fill="url(#pr04-grid)"/>
+  <rect width="1200" height="400" fill="url(#pr04-glow)"/>
+  <rect x="14" y="14" width="1172" height="372" rx="12" fill="none" stroke="#EAE4D622" stroke-width="1"/>
+
+  <g class="pr04-in pr04-d1">
+    <text class="pr04-mono" x="56" y="66" font-size="12" letter-spacing="2.6" fill="#1AA9A9">04 · COMPETITION INFRASTRUCTURE</text>
+  </g>
+  <g class="pr04-in pr04-d1">
+    <text class="pr04-serif" x="54" y="122" font-size="44" letter-spacing="-.5" fill="#EAE4D6">DEXTER PLAYZ</text>
+  </g>
+  <g class="pr04-in pr04-d2">
+    <text class="pr04-sans" x="56" y="188" font-size="14" fill="#9AA4AE"><tspan fill="#C41E3A" class="pr04-mono" font-size="12">›</tspan>  CTF platform — challenge management, dynamic scoring, first-blood bonuses</text><text class="pr04-sans" x="56" y="218" font-size="14" fill="#9AA4AE"><tspan fill="#C41E3A" class="pr04-mono" font-size="12">›</tspan>  JWT auth with refresh sessions · real-time leaderboard</text><text class="pr04-sans" x="56" y="248" font-size="14" fill="#9AA4AE"><tspan fill="#C41E3A" class="pr04-mono" font-size="12">›</tspan>  Seeded challenges across 7 categories · Docker Compose deploy</text>
+  </g>
+  <g class="pr04-in pr04-d3">
+    <g class="pr04-chip"><rect x="56.0" y="300.0" width="41.4" height="21.8" rx="10.9" fill="#0D141B" stroke="#EAE4D622" stroke-width="1"/><text x="76.7" y="315.9" text-anchor="middle" class="pr04-mono" font-size="11.5" fill="#EAE4D6">JWT</text></g>
+<g class="pr04-chip"><rect x="107.4" y="300.0" width="62.1" height="21.8" rx="10.9" fill="#0D141B" stroke="#EAE4D622" stroke-width="1"/><text x="138.4" y="315.9" text-anchor="middle" class="pr04-mono" font-size="11.5" fill="#EAE4D6">Docker</text></g>
+<g class="pr04-chip"><rect x="179.5" y="300.0" width="69.0" height="21.8" rx="10.9" fill="#0D141B" stroke="#EAE4D622" stroke-width="1"/><text x="214.0" y="315.9" text-anchor="middle" class="pr04-mono" font-size="11.5" fill="#EAE4D6">FastAPI</text></g>
+<g class="pr04-chip"><rect x="258.5" y="300.0" width="48.3" height="21.8" rx="10.9" fill="#0D141B" stroke="#EAE4D622" stroke-width="1"/><text x="282.6" y="315.9" text-anchor="middle" class="pr04-mono" font-size="11.5" fill="#EAE4D6">Vite</text></g>
+  </g>
+  <g class="pr04-in">
+    <polygon points="1148,150 1156,168 1140,168" fill="#FF3B4E"/><text class="pr04-mono" x="806" y="171" font-size="11" fill="#FF3B4E">#1</text><rect x="836" y="158" width="290" height="16" rx="3" fill="#FF3B4E" opacity=".85"/><text class="pr04-mono" x="1136" y="171" font-size="9" letter-spacing="1.5" fill="#76828F">team dexter</text><text class="pr04-mono" x="806" y="207" font-size="11" fill="#EAE4D6">#2</text><rect x="836" y="194" width="209" height="16" rx="3" fill="#EAE4D6" opacity=".85"/><text class="pr04-mono" x="1055" y="207" font-size="9" letter-spacing="1.5" fill="#76828F">team dexter</text><text class="pr04-mono" x="806" y="243" font-size="11" fill="#EAE4D6">#3</text><rect x="836" y="230" width="168" height="16" rx="3" fill="#EAE4D6" opacity=".85"/><text class="pr04-mono" x="1014" y="243" font-size="9" letter-spacing="1.5" fill="#76828F">team dexter</text><text class="pr04-mono" x="806" y="279" font-size="11" fill="#76828F">#4</text><rect x="836" y="266" width="133" height="16" rx="3" fill="#76828F" opacity=".85"/><text class="pr04-mono" x="979" y="279" font-size="9" letter-spacing="1.5" fill="#76828F">team dexter</text><text class="pr04-mono" x="806" y="315" font-size="11" fill="#76828F">#5</text><rect x="836" y="302" width="104" height="16" rx="3" fill="#76828F" opacity=".85"/><text class="pr04-mono" x="950" y="315" font-size="9" letter-spacing="1.5" fill="#76828F">team dexter</text><text class="pr04-mono" x="960" y="342" font-size="9" letter-spacing="2" fill="#76828F" text-anchor="middle">DYNAMIC SCORING — FIRST BLOOD BONUS</text>
+  </g>
+  <g class="pr04-in pr04-d4">
+    <rect x="56" y="352" width="1088" height="1" fill="#EAE4D614"/>
+    <text class="pr04-mono" x="56" y="376" font-size="10" letter-spacing="1.8" fill="#76828F">EVIDENCE: PRODUCTION-READY — INSPIRED BY CTFD, PICOCTF, HTB</text>
+    <a href="https://github.com/vaibhavthk/ctf-platform" target="_blank">
+      <text class="pr04-mono" x="1144" y="376" font-size="10" letter-spacing="1.5" fill="#1AA9A9" text-anchor="end">github.com/vaibhavthk/ctf-platform  ↗  ↗</text>
+    </a>
+  </g>
+</g>
+</svg>

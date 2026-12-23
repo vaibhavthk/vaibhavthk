@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="GHOSTMIRROR. Detect → Deceive → Track → Trap: attackers routed into a mirrored fake backend WRAITH threat scoring — IP reputation 25% · anomaly 35% · behavior 40% 92% attacker detection rate, zero false positives across 100+ attack scenarios Stack: FastAPI, Gemini, SQLite, Next.js 14.">
+<style>.pr02-serif { font-family: Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif; }
+.pr02-mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+.pr02-sans  { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+
+    .pr02-in   { animation: pr02-in 1.1s cubic-bezier(.16,1,.3,1) both; }
+    .pr02-d1   { animation-delay: .18s; }
+    .pr02-d2   { animation-delay: .38s; }
+    .pr02-d3   { animation-delay: .58s; }
+    .pr02-d4   { animation-delay: .78s; }
+    .pr02-draw { stroke-dasharray: 1300; stroke-dashoffset: 1300;
+                 animation: pr02-draw 1.9s cubic-bezier(.65,0,.35,1) .45s forwards; }
+    @keyframes pr02-in   { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @keyframes pr02-draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .pr02-in, .pr02-d1, .pr02-d2, .pr02-d3, .pr02-d4 { animation: none; }
+      .pr02-draw { animation: none; stroke-dashoffset: 0; }
+      .pr02-chip {}
+    }
+    
+    .pr02-chip { animation: pr02-in .7s cubic-bezier(.34,1.56,.64,1) both; }
+    .pr02-chip:nth-child(1) { animation-delay:.5s } .pr02-chip:nth-child(2) { animation-delay:.58s }
+    .pr02-chip:nth-child(3) { animation-delay:.66s } .pr02-chip:nth-child(4) { animation-delay:.74s }
+    .pr02-chip:nth-child(5) { animation-delay:.82s } .pr02-chip:nth-child(6) { animation-delay:.9s }
+    @keyframes pr02-in { from { opacity:0; transform: translateY(8px) } to { opacity:1; transform:none } }
+    .pr02-blink { animation: pr02-blink 1.6s ease-in-out infinite; }
+    @keyframes pr02-blink { 0%,100% { opacity:.3 } 50% { opacity:1 } }
+    </style>
+
+<defs>
+  <linearGradient id="pr02-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B1016"/><stop offset="1" stop-color="#07090D"/>
+  </linearGradient>
+  <pattern id="pr02-grid" width="26" height="26" patternUnits="userSpaceOnUse">
+    <path d="M26 0H0V26" fill="none" stroke="#1AA9A9" stroke-opacity=".05"/>
+  </pattern>
+  <radialGradient id="pr02-glow" cx="84%" cy="30%" r="55%">
+    <stop offset="0" stop-color="#571020" stop-opacity=".6"/><stop offset="1" stop-color="#571020" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="pr02-clip"><rect width="1200" height="400" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#pr02-clip)">
+  <rect width="1200" height="400" fill="url(#pr02-bg)"/>
+  <rect x="740" width="460" height="400" fill="url(#pr02-grid)"/>
+  <rect width="1200" height="400" fill="url(#pr02-glow)"/>
+  <rect x="14" y="14" width="1172" height="372" rx="12" fill="none" stroke="#EAE4D622" stroke-width="1"/>
+
+  <g class="pr02-in pr02-d1">
+    <text class="pr02-mono" x="56" y="66" font-size="12" letter-spacing="2.6" fill="#1AA9A9">02 · ACTIVE DEFENSE</text>
+  </g>
+  <g class="pr02-in pr02-d1">
+    <text class="pr02-serif" x="54" y="122" font-size="44" letter-spacing="-.5" fill="#EAE4D6">GHOSTMIRROR</text>
+  </g>
+  <g class="pr02-in pr02-d2">
+    <text class="pr02-sans" x="56" y="188" font-size="14" fill="#9AA4AE"><tspan fill="#C41E3A" class="pr02-mono" font-size="12">›</tspan>  Detect → Deceive → Track → Trap: attackers routed into a mirrored fake backend</text><text class="pr02-sans" x="56" y="218" font-size="14" fill="#9AA4AE"><tspan fill="#C41E3A" class="pr02-mono" font-size="12">›</tspan>  WRAITH threat scoring — IP reputation 25% · anomaly 35% · behavior 40%</text><text class="pr02-sans" x="56" y="248" font-size="14" fill="#9AA4AE"><tspan fill="#C41E3A" class="pr02-mono" font-size="12">›</tspan>  92% attacker detection rate, zero false positives across 100+ attack scenarios</text>
+  </g>
+  <g class="pr02-in pr02-d3">
+    <g class="pr02-chip"><rect x="56.0" y="300.0" width="69.0" height="21.8" rx="10.9" fill="#0D141B" stroke="#EAE4D622" stroke-width="1"/><text x="90.5" y="315.9" text-anchor="middle" class="pr02-mono" font-size="11.5" fill="#EAE4D6">FastAPI</text></g>
+<g class="pr02-chip"><rect x="135.0" y="300.0" width="62.1" height="21.8" rx="10.9" fill="#0D141B" stroke="#EAE4D622" stroke-width="1"/><text x="166.1" y="315.9" text-anchor="middle" class="pr02-mono" font-size="11.5" fill="#EAE4D6">Gemini</text></g>
+<g class="pr02-chip"><rect x="207.1" y="300.0" width="62.1" height="21.8" rx="10.9" fill="#0D141B" stroke="#EAE4D622" stroke-width="1"/><text x="238.1" y="315.9" text-anchor="middle" class="pr02-mono" font-size="11.5" fill="#EAE4D6">SQLite</text></g>
+<g class="pr02-chip"><rect x="279.2" y="300.0" width="89.7" height="21.8" rx="10.9" fill="#0D141B" stroke="#EAE4D622" stroke-width="1"/><text x="324.1" y="315.9" text-anchor="middle" class="pr02-mono" font-size="11.5" fill="#EAE4D6">Next.js 14</text></g>
+  </g>
+  <g class="pr02-in">
+    
+  <rect x="856" y="150" width="128" height="74" rx="6" fill="#101722" stroke="#EAE4D614" stroke-dasharray="4 4"/>
+  <text class="pr02-mono" x="920" y="180" font-size="9" letter-spacing="1.5" fill="#76828F" text-anchor="middle">REAL BACKEND</text>
+  <text class="pr02-mono" x="920" y="198" font-size="9" letter-spacing="1.5" fill="#76828F" text-anchor="middle">(NEVER TOUCHED)</text>
+  <rect x="1006" y="150" width="128" height="74" rx="6" fill="#571020" fill-opacity=".5" stroke="#C41E3A" stroke-width="1.2"/>
+  <text class="pr02-mono" x="1070" y="180" font-size="9" letter-spacing="1.5" fill="#EAE4D6" text-anchor="middle">MIRROR WORLD</text>
+  <text class="pr02-mono" x="1070" y="198" font-size="9" letter-spacing="1.5" fill="#FF3B4E" text-anchor="middle">ATTACKER TRAPPED</text>
+  <path d="M 800 240 C 830 240 838 187 854 187" fill="none" stroke="#76828F" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <path d="M 800 240 C 860 240 950 240 1004 187" fill="none" stroke="#C41E3A" stroke-width="1.6"/>
+  <polygon points="1004,187 994,183 996,194" fill="#C41E3A"/>
+  <circle cx="800" cy="240" r="4" fill="#EAE4D6"/>
+  <text class="pr02-mono" x="790" y="262" font-size="9" letter-spacing="1.5" fill="#9AA4AE">ATTACKER</text>
+  <circle cx="940" cy="252" r="3" fill="#1AA9A9" class="pr02-blink"/>
+  <text class="pr02-mono" x="952" y="256" font-size="9" letter-spacing="1.5" fill="#1AA9A9">SOC ALERT — REAL TIME</text>
+  </g>
+  <g class="pr02-in pr02-d4">
+    <rect x="56" y="352" width="1088" height="1" fill="#EAE4D614"/>
+    <text class="pr02-mono" x="56" y="376" font-size="10" letter-spacing="1.8" fill="#76828F">EVIDENCE: SOC ALERTS IN REAL TIME · MITRE MAPPING · HONEYTOKENS</text>
+    <a href="https://github.com/vaibhavthk/GHOSTMIRROR" target="_blank">
+      <text class="pr02-mono" x="1144" y="376" font-size="10" letter-spacing="1.5" fill="#1AA9A9" text-anchor="end">github.com/vaibhavthk/GHOSTMIRROR  ↗</text>
+    </a>
+  </g>
+</g>
+</svg>
